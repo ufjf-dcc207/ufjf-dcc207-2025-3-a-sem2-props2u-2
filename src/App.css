@@ -1,3 +1,9 @@
+.app-container h1 {
+  font-size:20px;
+  margin: 0 auto;
+}
+
+
 .app-container {
   font-family: sans-serif; 
   display: flex;
@@ -9,9 +15,9 @@
 
 .logo-artista {
   display: flex;
-  max-width: 50px;
+  max-width: 25px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 1rem;
 }
 
 .botao-album {
@@ -24,11 +30,11 @@
 .foto-artista-grid{
   display: grid;
   margin: 0 auto;
-  gap: 2rem;
 }
 
 .discografia-grid {
-  display: flex;
-  gap: 2rem; 
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 1rem; 
 }
 

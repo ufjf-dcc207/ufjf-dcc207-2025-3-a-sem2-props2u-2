@@ -13,9 +13,10 @@ function App() {
   const [albumClicado,setAlbumClicado] = useState<Album | null>(null);
   
   return (
+    <div className="escala">
     <div className="app-container">
-      <img className="logo-artista" src="https://d2umolmz9zcmr8.cloudfront.net/unsafe/500x0/filters:no_upscale():quality(60)/contentmedia%2Fb02687b9-a7c9-4c9b-bd30-aabcf2496d74.png"></img>
       <h1>Discografia de JPEGMAFIA</h1>
+      <img className="logo-artista" src="https://d2umolmz9zcmr8.cloudfront.net/unsafe/500x0/filters:no_upscale():quality(60)/contentmedia%2Fb02687b9-a7c9-4c9b-bd30-aabcf2496d74.png"></img>
       <section className="foto-artista-grid">
       <FotoArtista/>
       </section>
@@ -30,6 +31,7 @@ function App() {
         ))}
       </section>
       {albumClicado && <AlbumSelecionado album={albumClicado} fechar={() => {setAlbumClicado(null)}}/>}
+    </div>
     </div>
   );
 }
