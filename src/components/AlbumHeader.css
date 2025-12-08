@@ -1,4 +1,10 @@
-
+.album-foto {
+  width: 200px;         
+  height: 200px;        
+  object-fit: cover;    
+  display: flex;       
+  margin: 0 auto;    
+}
 
 .album-header h2 {
   margin-top: 0; 

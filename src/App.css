@@ -2,9 +2,16 @@
   font-family: sans-serif; 
   display: flex;
   flex-direction: column;
-  max-width: 100%; 
+  max-width: 55%; 
   margin: 0 auto;  
   padding: 2rem; 
+}
+
+.logo-artista {
+  display: flex;
+  max-width: 50px;
+  margin: 0 auto;
+  padding: 2rem;
 }
 
 .botao-album {
@@ -13,8 +20,6 @@
     border: none;
     font-size:0;  
 }
-
-
 
 .foto-artista-grid{
   display: grid;

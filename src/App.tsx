@@ -3,6 +3,7 @@ import { AlbumSelecionado } from './components/AlbumSelecionado';
 import { useState } from 'react';
 import { discografiaJPEGMAFIA } from './dados'; 
 import { FotoArtista } from './components/FotoArtista.tsx';
+
 import type { Album } from './dados.ts';
 
 import "./App.css";
@@ -13,8 +14,9 @@ function App() {
   
   return (
     <div className="app-container">
-      <section className="foto-artista-grid">
+      <img className="logo-artista" src="https://d2umolmz9zcmr8.cloudfront.net/unsafe/500x0/filters:no_upscale():quality(60)/contentmedia%2Fb02687b9-a7c9-4c9b-bd30-aabcf2496d74.png"></img>
       <h1>Discografia de JPEGMAFIA</h1>
+      <section className="foto-artista-grid">
       <FotoArtista/>
       </section>
       <section className="discografia-grid">

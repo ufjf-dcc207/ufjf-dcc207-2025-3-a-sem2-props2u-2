@@ -1,18 +1,11 @@
-// aqui ficam as informações brutas do projeto.
-// a interface é o que determina o que cada objeto precisa ter
 
-//artistas sao uma colecao de albums
-//albums sao uma colecao de musicas
-
-
-//menor componente, a musica. o 'atomo'. diz o que ela precisa ter.
 export interface Musica {
     titulo: string;
     id: number;
 }
-//diz o que o album precisa ter
 
 export interface Album {
+    foto: string;
     titulo: string;
     estilos: string[];
     tracklist: Musica[];
@@ -20,17 +13,16 @@ export interface Album {
     id: number;
 }
 
-//diz o que o artista precisa ter
 
 export interface Artista {
     nome: string;
     estilos: string[];
 }
 
-//constante com a discografia inteira
 export const discografiaJPEGMAFIA: Album[] = [
   {
     id: 1,
+    foto: "https://upload.wikimedia.org/wikipedia/pt/8/80/JPEGMafia_-_Veteran.jpeg",
     titulo: "Veteran",
     ano: 2018,
     estilos: ["Experimental Hip Hop", "Glitch Hop", "Industrial Hip Hop", "Hardcore Hip Hop", "Cloud Rap", "Political Hip Hop", "Trap"],
@@ -58,6 +50,7 @@ export const discografiaJPEGMAFIA: Album[] = [
   },
   {
     id: 2,
+    foto: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx-OFRFXJ1RC3SIA8iWmASwsLTnuo_aX9e1w&s",
     titulo: "All My Heroes Are Cornballs",
     ano: 2019,
     estilos: ["Experimental Hip Hop", "Glitch Hop", "Alternative R&B", "Cloud Rap", "Hardcore Hip Hop"],
@@ -84,6 +77,7 @@ export const discografiaJPEGMAFIA: Album[] = [
   },
   {
     id: 3,
+    foto: "https://cdn.craft.cloud/3747bbfe-07db-499d-aa3d-b239ba21c062/assets/albums/jpgmafia-lp-offline-art.jpg?width=1200&format=webp&fit=cover&s=mv_xFf5gUjM2Ob9ov-MUU_Ktrv8TucgZXLg9EcMoD90",
     titulo: "LP! (Offline Version)",
     ano: 2021,
     estilos: ["Experimental Hip Hop", "Hardcore Hip Hop", "Cloud Rap", "Glitch Hop", "Alternative R&B"],
@@ -112,6 +106,7 @@ export const discografiaJPEGMAFIA: Album[] = [
   },
   {
     id: 4,
+    foto: "https://cdn-images.dzcdn.net/images/cover/e4cba71c38e5a5410c075ca60e639739/0x1900-000000-80-0-0.jpg",
     titulo: "SCARING THE HOES",
     ano: 2023,
     estilos: ["Experimental Hip Hop", "Hardcore Hip Hop", "Glitch Hop", "Industrial Hip Hop", "Jazz Rap"],
@@ -134,6 +129,7 @@ export const discografiaJPEGMAFIA: Album[] = [
   },
   {
     id: 5,
+    foto: "https://f4.bcbits.com/img/a2999416061_10.jpg",
     titulo: "I LAY DOWN MY LIFE FOR YOU",
     ano: 2024,
     estilos: ["Experimental Hip Hop", "Hardcore Hip Hop", "Rap Rock", "Industrial Hip Hop"],
