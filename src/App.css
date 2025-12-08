@@ -2,8 +2,6 @@
   font-size:20px;
   margin: 0 auto;
 }
-
-
 .app-container {
   font-family: sans-serif; 
   display: flex;
@@ -15,9 +13,16 @@
 
 .logo-artista {
   display: flex;
-  max-width: 25px;
+  max-width: 70px;
   margin: 0 auto;
   padding: 1rem;
+}
+
+.botao-logo{
+    background: transparent;
+    display:grid;
+    border: none;
+    font-size:0;  
 }
 
 .botao-album {
